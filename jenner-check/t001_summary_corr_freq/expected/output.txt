@@ -1,0 +1,148 @@
+                                                   The Jenner System               17:58 Tuesday, December 1, 2026     1
+
+                                                  The MEANS Procedure
+
+                                             Analysis Variable : MSPBscore
+
+                                    N
+         Hospital_overall_rating  Obs   N          Mean        Median       Std Dev       Minimum       Maximum
+         ------------------------------------------------------------------------------------------------------
+                               1   12  12          0.97          0.95          0.13          0.79          1.18
+
+                               2   12  12          1.01          1.05          0.13          0.78          1.18
+
+                               3   12  12          0.94          0.93          0.13          0.74          1.17
+
+                               4   12  12          0.92          0.90          0.15          0.73          1.13
+
+                               5   12  12          0.93          0.94          0.12          0.73          1.12
+         ------------------------------------------------------------------------------------------------------
+
+                                      Hospital_overall_rating  Coeff of Variation
+                                      -------------------------------------------
+                                                            1               13.04
+
+                                                            2               13.31
+
+                                                            3               13.29
+
+                                                            4               15.87
+
+                                                            5               12.91
+                                      -------------------------------------------
+
+
+                                          MSPB scores by Hospital Star Ratings     17:58 Tuesday, December 1, 2026     2
+
+                                                   The CORR Procedure
+
+13  Variables:  Hospital_overall_rating MSPBscore MORTGrpMeasureCount CountFacilityMORT SafetyGrpMeasureCount CountFacilitySafety READMGrpMeasureCount CountFacilityREADM PtExpGrpMeasureCount TEGrpMeasureCount CountFacilityTE RUCA1    costIndex
+
+
+                                                   Simple Statistics
+
+             Variable                        N        Mean     Std Dev         Sum     Minimum     Maximum
+
+             Hospital_overall_rating        60     3.00000     1.42615   180.00000     1.00000     5.00000
+             MSPBscore                      60     0.95500     0.13068    57.30000     0.73000     1.18000
+             MORTGrpMeasureCount            60     3.00000     0.00000   180.00000     3.00000     3.00000
+             CountFacilityMORT              60    94.00000    44.09735        5640    24.00000   169.00000
+             SafetyGrpMeasureCount          60     3.50000     1.51266   210.00000     2.00000     5.00000
+             CountFacilitySafety            60    77.50000    34.40413        4650    24.00000   134.00000
+             READMGrpMeasureCount           60     5.50000     1.12747   330.00000     4.00000     7.00000
+             CountFacilityREADM             60    93.50000    40.91227        5610    26.00000   163.00000
+             PtExpGrpMeasureCount           60     7.00000     0.82339   420.00000     6.00000     8.00000
+             TEGrpMeasureCount              60     6.00000     1.00844   360.00000     5.00000     7.00000
+             CountFacilityTE                60   131.50000    57.36517        7890    35.00000   228.00000
+             RUCA1                          60     5.50000     2.89652   330.00000     1.00000    10.00000
+             costIndex                      60   103.96667     8.83266        6238    88.50000   119.00000
+
+
+                                                                                                                     Pearson Correlation Coefficients, N = 60
+                                                                                                                           Prob > |r| under H0: Rho=0
+
+                         Hospital_overall_rating     MSPBscore  MORTGrpMeasureCount  CountFacilityMORT  SafetyGrpMeasureCount  CountFacilitySafety  READMGrpMeasureCount  CountFacilityREADM  PtExpGrpMeasureCount  TEGrpMeasureCount  CountFacilityTE         RUCA1     costIndex
+
+Hospital_overall_rating                  1.00000      -0.19099                    .           -0.00809                0.00000              0.02073               0.00000             0.11620               0.00000            0.00000          0.04558       0.00000       0.16146
+                                                        0.1438                    .             0.9511                 1.0000               0.8751                1.0000              0.3766                1.0000             1.0000           0.7295        1.0000        0.2178
+
+MSPBscore                               -0.19099       1.00000                    .           -0.10780               -0.00000              0.01206              -0.06902             0.13157               0.11027           -0.00000          0.22972       0.02687      -0.03054
+                                          0.1438                                  .             0.4123                 1.0000               0.9271                0.6003              0.3163                0.4016             1.0000           0.0775        0.8385        0.8168
+
+MORTGrpMeasureCount                            .             .                    .                  .                      .                    .                     .                   .                     .                  .                .             .             .
+                                               .             .                                       .                      .                    .                     .                   .                     .                  .                .             .             .
+
+CountFacilityMORT                       -0.00809      -0.10780                    .            1.00000                0.02287             -0.02123               0.10227             0.03251               0.01867            0.02287         -0.05776       0.03583      -0.13242
+                                          0.9511        0.4123                    .                                    0.8623               0.8721                0.4368              0.8053                0.8874             0.8623           0.6611        0.7858        0.3132
+
+SafetyGrpMeasureCount                    0.00000      -0.00000                    .            0.02287                1.00000             -0.01466               0.44721            -0.06162               0.00000            1.00000         -0.08497       0.17408      -0.00381
+                                          1.0000        1.0000                    .             0.8623                                      0.9115                0.0003              0.6400                1.0000             <.0001           0.5186        0.1834        0.9770
+
+CountFacilitySafety                      0.02073       0.01206                    .           -0.02123               -0.01466              1.00000              -0.03277             0.30098               0.01197           -0.01466         -0.03843      -0.02296       0.06866
+                                          0.8751        0.9271                    .             0.8721                 0.9115                                     0.8037              0.0194                0.9277             0.9115           0.7706        0.8618        0.6022
+
+READMGrpMeasureCount                     0.00000      -0.06902                    .            0.10227                0.44721             -0.03277               1.00000             0.01653               0.00000            0.44721         -0.08517       0.07785      -0.00851
+                                          1.0000        0.6003                    .             0.4368                 0.0003               0.8037                                    0.9002                1.0000             0.0003           0.5176        0.5544        0.9485
+
+CountFacilityREADM                       0.11620       0.13157                    .            0.03251               -0.06162              0.30098               0.01653             1.00000               0.02013           -0.06162         -0.02683      -0.01645      -0.00192
+                                          0.3766        0.3163                    .             0.8053                 0.6400               0.0194                0.9002                                    0.8787             0.6400           0.8388        0.9007        0.9884
+
+PtExpGrpMeasureCount                     0.00000       0.11027                    .            0.01867                0.00000              0.01197               0.00000             0.02013               1.00000            0.00000          0.05024       0.00000       0.13983
+                                          1.0000        0.4016                    .             0.8874                 1.0000               0.9277                1.0000              0.8787                                   1.0000           0.7031        1.0000        0.2866
+
+TEGrpMeasureCount                        0.00000      -0.00000                    .            0.02287                1.00000             -0.01466               0.44721            -0.06162               0.00000            1.00000         -0.08497       0.17408      -0.00381
+                                          1.0000        1.0000                    .             0.8623                 <.0001               0.9115                0.0003              0.6400                1.0000                              0.5186        0.1834        0.9770
+
+CountFacilityTE                          0.04558       0.22972                    .           -0.05776               -0.08497             -0.03843              -0.08517            -0.02683               0.05024           -0.08497          1.00000       0.03009       0.01395
+                                          0.7295        0.0775                    .             0.6611                 0.5186               0.7706                0.5176              0.8388                0.7031             0.5186                         0.8195        0.9158
+
+RUCA1                                    0.00000       0.02687                    .            0.03583                0.17408             -0.02296               0.07785            -0.01645               0.00000            0.17408          0.03009       1.00000       0.03511
+                                          1.0000        0.8385                    .             0.7858                 0.1834               0.8618                0.5544              0.9007                1.0000             0.1834           0.8195                      0.7900
+
+costIndex                                0.16146      -0.03054                    .           -0.13242               -0.00381              0.06866              -0.00851            -0.00192               0.13983           -0.00381          0.01395       0.03511       1.00000
+                                          0.2178        0.8168                    .             0.3132                 0.9770               0.6022                0.9485              0.9884                0.2866             0.9770           0.9158        0.7900
+
+                                          MSPB scores by Hospital Star Ratings     17:58 Tuesday, December 1, 2026     3
+
+                                                   The FREQ Procedure
+
+                                                                           Cumulative    Cumulative
+                     hospital_type                Frequency     Percent     Frequency      Percent
+                     ------------------------------------------------------------------------------
+                     Acute Care Hospitals               20       33.33            20        33.33
+                     Childrens                          20       33.33            40        66.67
+                     Critical Access Hospitals          20       33.33            60       100.00
+
+                                                                 Cumulative    Cumulative
+                               state    Frequency     Percent     Frequency      Percent
+                               ----------------------------------------------------------
+                               CA             12       20.00            12        20.00
+                               NY             12       20.00            24        40.00
+                               OH             12       20.00            36        60.00
+                               TX             12       20.00            48        80.00
+                               WA             12       20.00            60       100.00
+
+                                                                    Cumulative    Cumulative
+                            county_name    Frequency     Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            Adams                12       20.00            12        20.00
+                            Clay                 12       20.00            24        40.00
+                            Lake                 12       20.00            36        60.00
+                            Polk                 12       20.00            48        80.00
+                            Union                12       20.00            60       100.00
+
+                                          MSPB scores by Hospital Star Ratings     17:58 Tuesday, December 1, 2026     4
+
+                                                  The MEANS Procedure
+
+ Variable                  N          Mean        Median       Std Dev       Minimum       Maximum  Coeff of Variation
+ ---------------------------------------------------------------------------------------------------------------------
+ MSPBscore                60          0.96          0.95          0.13          0.73          1.18               13.68
+ Hospital_overall_rating  60          3.00          3.00          1.43          1.00          5.00               47.54
+ costIndex                60        103.97        104.00          8.83         88.50        119.00                8.50
+ CountFacilityMORT        60         94.00         93.50         44.10         24.00        169.00               46.91
+ CountFacilitySafety      60         77.50         77.50         34.40         24.00        134.00               44.39
+ CountFacilityREADM       60         93.50         93.00         40.91         26.00        163.00               43.76
+ CountFacilityTE          60        131.50        131.50         57.37         35.00        228.00               43.62
+ ---------------------------------------------------------------------------------------------------------------------
+

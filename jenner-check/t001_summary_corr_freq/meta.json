@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_summary_corr_freq",
+  "source_file": "AnalysisBasedOnRUCs.sas",
+  "source_blob_sha": "8d07547beb9ad52f066f778533e0b7fe3eaafd32",
+  "source_commit": "64fe7942081d33cd7001e07be0725aa53c52d616",
+  "notes": "Numeric summary, boxplots, histograms, PROC CORR and PROC FREQ statements from AnalysisBasedOnRUCs.sas, unchanged; the xlsx PROC IMPORT is replaced by a generated 60-row stand-in with the same column names."
+}

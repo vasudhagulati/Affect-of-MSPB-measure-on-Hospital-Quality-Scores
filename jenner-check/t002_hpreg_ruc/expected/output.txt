@@ -1,0 +1,49 @@
+                                                   The Jenner System               17:58 Tuesday, December 1, 2026     1
+
+Performance Information
+
+Execution Mode     Single-Machine
+Number of Threads  1
+
+
+Number of Observations Read                 60
+Number of Observations Used                 60
+Number of Observations Used for Training    48
+Number of Observations Used for Validation  12
+
+
+                                                  The HPREG Procedure
+                                      Dependent Variable: Hospital_overall_rating                
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   7       11.060301     1.580043      0.76    0.6220
+                       Error                  40       82.939699     2.073492                    
+                       Corrected Total        47       94.000000                                 
+
+                                                    Fit Statistics      
+
+                                               Statistic           Value
+                                               --------------  ---------
+                                               Root MSE         1.439963
+                                               R-Square           0.1177
+                                               Adj R-Sq          -0.0367
+                                               AIC             92.251815
+                                               AICC            96.988657
+                                               SBC             57.221423
+                                               ASE (Train)      1.727910
+                                               ASE (Validate)   2.131096
+
+                                                  Parameter Estimates                             
+
+                      Parameter                  DF   Estimate  Standard Error   t Value  Pr > |t|
+                      -------------------  --------  ---------  --------------  --------  --------
+                      Intercept                   1   2.468634        3.097221      0.80    0.4301
+                      EmergencyServices           1  -0.620473        0.833830     -0.74    0.4612
+                      MSPBscore                   1  -3.056798        1.727354     -1.77    0.0844
+                      CountFacilityMORT           1  -0.000447        0.004714     -0.09    0.9250
+                      CountFacilitySafety         1  -0.004158        0.007720     -0.54    0.5931
+                      CountFacilityREADM          1   0.003184        0.005658      0.56    0.5767
+                      CountFacilityTE             1   0.002826        0.003772      0.75    0.4581
+                      costIndex                   1   0.035526        0.024879      1.43    0.1611
+

@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-01T17:58:53.253544Z",
+  "_captured_run_id": "r_3ce593bc8a794360a8f707d515d09aa0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.RUC has 60 observations and 18 variables.",
+    "NOTE: PROC HPREG statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
